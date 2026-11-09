@@ -7,3 +7,11 @@ public class AddNumber {
         System.out.println(firstNumber + secondNumber);
     }
 }
+
+
+
+/*
+ * java AddNumber   10 20
+o/p : 30
+ */
+

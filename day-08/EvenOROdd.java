@@ -9,6 +9,15 @@ class Solution {
         
        boolean evenOrOdd = isEven(n);
        System.out.println(evenOrOdd);
+       if(evenOrOdd == true)
+       {
+           System.out.println("Even Number");
+       }
+       else
+        {
+            System.out.println("Odd Number");
+       }
+     
     }
         
     static boolean isEven(int n) {

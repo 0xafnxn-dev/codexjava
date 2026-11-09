@@ -26,7 +26,9 @@ class Amazon
 		
 		String deliveryType = getDeliveryType(isPrime);
 		System.out.println(deliveryType);
-		System.out.println("Total amount to be paid : ");
+		System.out.println("Total amount to be paid : "+ orderAmount);
+
+		System.err.println("thank you");
 	}
 	
 	static String priceOfOrder(int orderAmount)
@@ -47,6 +49,8 @@ class Amazon
 		{
 			return "Standard Delivery";
 		}
+
+		
 	}	
 }
 	
