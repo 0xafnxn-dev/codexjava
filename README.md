@@ -1,21 +1,3 @@
-Understood, Afnan. From now on, I'll follow this format for your Java class notes.
-
-- 🎨 **Colourful notes with emojis and highlighted keywords.**
-- 📖 Proper definitions in simple English that you can directly explain in interviews.
-- 🧑‍🏫 Everything explained by your instructor, including small discussions.
-- 💻 Sir's original programs, outputs and step-by-step execution.
-- 🧠 Internal working and visual representation using diagrams.
-- 🙋 Student doubts and instructor's answers.
-- 💡 My additional explanations wherever required.
-- ⚠️ Common mistakes and technical corrections.
-- 🗣️ Sir's advice, interview tips, jokes and off-topic discussions.
-- 🎯 Interview questions with professional answers.
-- 📝 Practice questions and revision cheat sheets.
-- ❌ No timestamps.
-- ❌ No PDF or Word document until you explicitly ask.
-
-I'll use the complete available transcript and visually verified program for this lesson. Where the automatic subtitles are unclear, I'll avoid inventing the instructor's words.
-
 ---
 
 # ☕ DAY 56 — JAVA COLLECTION FRAMEWORK
